@@ -1,0 +1,122 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: M
+      - generic [ref=e7]:
+        - paragraph [ref=e8]: macOS utility
+        - heading "Mac Dev Cleaner" [level=1] [ref=e9]
+      - paragraph [ref=e10]: A focused desktop console for reclaiming development cache space without touching Docker.
+    - generic [ref=e13]:
+      - strong [ref=e14]: Ready
+      - generic [ref=e15]: Run all safe cleanups
+  - generic [ref=e16]:
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - paragraph [ref=e19]: Safe action 1 of 12
+        - heading "Run all safe cleanups" [level=2] [ref=e20]
+      - button "Run cleanup" [ref=e21] [cursor=pointer]
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - strong [ref=e27]: Safe actions
+            - generic [ref=e28]: Routine cleanup
+          - generic [ref=e29]:
+            - button "Safe Recommended Run all safe cleanups Node, Android/Gradle, Homebrew, and macOS user caches." [ref=e30] [cursor=pointer]:
+              - generic [ref=e31]:
+                - generic [ref=e32]: Safe
+                - generic [ref=e33]: Recommended
+              - strong [ref=e34]: Run all safe cleanups
+              - generic [ref=e35]: Node, Android/Gradle, Homebrew, and macOS user caches.
+            - button "Safe Low risk Node caches npm, yarn, pnpm, and node-gyp cache cleanup." [ref=e36] [cursor=pointer]:
+              - generic [ref=e37]:
+                - generic [ref=e38]: Safe
+                - generic [ref=e39]: Low risk
+              - strong [ref=e40]: Node caches
+              - generic [ref=e41]: npm, yarn, pnpm, and node-gyp cache cleanup.
+            - button "Safe Low risk Android Studio + Gradle Gradle daemons, wrapper distributions, and IDE temp caches." [ref=e42] [cursor=pointer]:
+              - generic [ref=e43]:
+                - generic [ref=e44]: Safe
+                - generic [ref=e45]: Low risk
+              - strong [ref=e46]: Android Studio + Gradle
+              - generic [ref=e47]: Gradle daemons, wrapper distributions, and IDE temp caches.
+            - button "Safe Low risk Homebrew cleanup Unused dependencies and old package versions." [ref=e48] [cursor=pointer]:
+              - generic [ref=e49]:
+                - generic [ref=e50]: Safe
+                - generic [ref=e51]: Low risk
+              - strong [ref=e52]: Homebrew cleanup
+              - generic [ref=e53]: Unused dependencies and old package versions.
+            - button "Safe Low risk macOS user caches/logs User cache and log folders only." [ref=e54] [cursor=pointer]:
+              - generic [ref=e55]:
+                - generic [ref=e56]: Safe
+                - generic [ref=e57]: Low risk
+              - strong [ref=e58]: macOS user caches/logs
+              - generic [ref=e59]: User cache and log folders only.
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - strong [ref=e62]: Optional actions
+            - generic [ref=e63]: Needs confirmation
+          - generic [ref=e64]:
+            - button "Optional Can be large iOS Simulator cleanup Unavailable runtimes and CoreSimulator cache data." [ref=e65] [cursor=pointer]:
+              - generic [ref=e66]:
+                - generic [ref=e67]: Optional
+                - generic [ref=e68]: Can be large
+              - strong [ref=e69]: iOS Simulator cleanup
+              - generic [ref=e70]: Unavailable runtimes and CoreSimulator cache data.
+            - button "Optional May require re-indexing AI tool caches Codeium, Windsurf, and Gemini cache folders." [ref=e71] [cursor=pointer]:
+              - generic [ref=e72]:
+                - generic [ref=e73]: Optional
+                - generic [ref=e74]: May require re-indexing
+              - strong [ref=e75]: AI tool caches
+              - generic [ref=e76]: Codeium, Windsurf, and Gemini cache folders.
+            - button "Optional Deletes virtual devices Android AVD cleanup Emulators, virtual devices, and AVD snapshots." [ref=e77] [cursor=pointer]:
+              - generic [ref=e78]:
+                - generic [ref=e79]: Optional
+                - generic [ref=e80]: Deletes virtual devices
+              - strong [ref=e81]: Android AVD cleanup
+              - generic [ref=e82]: Emulators, virtual devices, and AVD snapshots.
+            - button "Optional Requires re-download Android SDK extras System images, build tools, and installed platforms." [ref=e83] [cursor=pointer]:
+              - generic [ref=e84]:
+                - generic [ref=e85]: Optional
+                - generic [ref=e86]: Requires re-download
+              - strong [ref=e87]: Android SDK extras
+              - generic [ref=e88]: System images, build tools, and installed platforms.
+            - button "Optional Choose folder node_modules sweeper Recursively removes node_modules under a chosen project folder." [ref=e89] [cursor=pointer]:
+              - generic [ref=e90]:
+                - generic [ref=e91]: Optional
+                - generic [ref=e92]: Choose folder
+              - strong [ref=e93]: node_modules sweeper
+              - generic [ref=e94]: Recursively removes node_modules under a chosen project folder.
+            - button "Optional Maximum cleanup Run everything Safe plus optional large cleanups. Docker is still not touched." [ref=e95] [cursor=pointer]:
+              - generic [ref=e96]:
+                - generic [ref=e97]: Optional
+                - generic [ref=e98]: Maximum cleanup
+              - strong [ref=e99]: Run everything
+              - generic [ref=e100]: Safe plus optional large cleanups. Docker is still not touched.
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - strong [ref=e103]: Utilities
+            - generic [ref=e104]: Review only
+          - button "Utility No deletion Large file detector Lists large files without deleting anything." [ref=e106] [cursor=pointer]:
+            - generic [ref=e107]:
+              - generic [ref=e108]: Utility
+              - generic [ref=e109]: No deletion
+            - strong [ref=e110]: Large file detector
+            - generic [ref=e111]: Lists large files without deleting anything.
+      - complementary [ref=e112]:
+        - generic [ref=e113]:
+          - generic [ref=e114]:
+            - text: Safe
+            - heading "Run all safe cleanups" [level=3] [ref=e115]
+          - strong [ref=e116]: Recommended
+        - paragraph [ref=e117]: Node, Android/Gradle, Homebrew, and macOS user caches.
+        - generic [ref=e118]:
+          - generic [ref=e119]: Scope
+          - paragraph [ref=e120]: Runs the low-risk cleanup set in sequence.
+        - generic [ref=e121]:
+          - generic [ref=e122]: Docker is not touched.
+          - generic [ref=e123]: Close IDEs before large cleanups.
+          - generic [ref=e124]: Output is captured after the script finishes.
+    - generic [ref=e125]:
+      - generic [ref=e126]: script output
+      - generic [ref=e128]: No cleanup has run yet.

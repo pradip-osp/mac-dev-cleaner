@@ -1,0 +1,25 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: M
+      - generic [ref=e7]:
+        - paragraph [ref=e8]: storage manager
+        - heading "Mac Dev Cleaner" [level=1] [ref=e9]
+    - navigation "Storage views" [ref=e10]:
+      - button "Overview" [ref=e11] [cursor=pointer]
+      - button "Large Files" [ref=e12] [cursor=pointer]
+      - button "Apps" [ref=e13] [cursor=pointer]
+      - button "Cleanups" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - generic [ref=e18]:
+        - strong [ref=e19]: Ready
+        - generic [ref=e20]: Run storage scan
+      - button "Scan Mac" [ref=e21] [cursor=pointer]
+  - generic [ref=e23]:
+    - paragraph [ref=e24]: storage scan
+    - heading "Build a detailed summary first" [level=2] [ref=e25]
+    - paragraph [ref=e26]: Scan common user folders, application bundles, developer caches, downloads, simulator data, and package-manager caches. Nothing is deleted during scanning.
+    - button "Scan Mac" [ref=e27] [cursor=pointer]
+  - generic [ref=e28]:
+    - generic [ref=e29]: activity log
+    - generic [ref=e31]: No scan has run yet.
